@@ -17,6 +17,7 @@ Login a user
 + _**Response**_ 200 (application/json)
 
         {
+            "error": null,
             "accessToken": "qwescqwcqwcwgqe12efwqf1c"
         }
 
@@ -37,6 +38,7 @@ Register a user
 + _**Response**_ 200 (application/json)
 
         {
+            "error": null,
             "user": {
                "userName": "Example",
                "email": "email@domain.com"
